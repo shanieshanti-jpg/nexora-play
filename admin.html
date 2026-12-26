@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a13"><title>NEXORA PLAY — Creator Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/admin.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="admin-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXORA <b>PLAY</b><small>CREATOR PORTAL</small></span></a><a class="admin-link" href="index.html">← View public website</a></header>
+<main class="admin-wrap">
+  <section class="login-panel" id="loginPanel">
+    <div class="eyebrow">NEXORA PLAY · SECURE ACCESS</div><h1>Creator <span>portal.</span></h1><p>Sign in with the administrator account you create in Supabase.</p>
+    <form id="loginForm"><label>Email address<input id="email" type="email" required autocomplete="username" placeholder="admin@example.com"></label><label>Password<input id="password" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="btn btn-primary" type="submit">Sign in securely ↗</button></form><div class="notice" id="loginNotice">Connect Supabase in assets/config.js before signing in.</div>
+  </section>
+  <section id="dashboard" class="dashboard hidden">
+    <div class="dashboard-top"><div><div class="eyebrow">CONTROL CENTER</div><h1>Game <span>management.</span></h1><p>Manage your published collection from one place.</p></div><button class="btn btn-ghost" id="logoutBtn">Sign out</button></div>
+    <div class="admin-stats"><div><small>TOTAL GAMES</small><b id="totalGames">0</b></div><div><small>PUBLISHED</small><b id="publishedGames">0</b></div><div><small>TOTAL DOWNLOADS</small><b id="totalDownloads">0</b></div></div>
+    <div class="admin-columns">
+      <section class="admin-card"><div class="card-heading"><div><div class="eyebrow">LIBRARY</div><h2>Your games</h2></div><button class="btn btn-primary" id="newGameBtn">+ Add game</button></div><div id="adminGameList" class="admin-game-list"></div></section>
+      <section class="admin-card" id="editorCard"><div class="eyebrow">PUBLISHING STUDIO</div><h2 id="editorTitle">Add a new game</h2><form id="gameForm">
+        <input type="hidden" id="gameId">
+        <label>Game title<input id="gameTitle" required maxlength="90" placeholder="e.g. Neon Drift"></label>
+        <label>Category<select id="gameCategory" required><option>Arcade</option><option>Puzzle</option><option>Racing</option><option>Sports</option><option>Adventure</option><option>Strategy</option></select></label>
+        <label>Short description<textarea id="gameDescription" required maxlength="500" rows="3" placeholder="Tell players what makes this game exciting."></textarea></label>
+        <label>Cover artwork URL<input id="coverUrl" type="url" placeholder="https://..."></label>
+        <label>APK / download URL<input id="downloadUrl" type="url" placeholder="https://..."></label>
+        <div class="form-two"><label>Version<input id="gameVersion" value="1.0" required></label><label>File size<input id="fileSize" placeholder="e.g. 45 MB"></label></div>
+        <label class="check-label"><input id="published" type="checkbox" checked> Publish this game on the public website</label>
+        <button class="btn btn-primary" type="submit" id="saveGameBtn">Save game</button><button class="btn btn-ghost hidden" type="button" id="cancelEditBtn">Cancel editing</button>
+        <div class="notice" id="formNotice"></div>
+      </form></section>
+    </div>
+    <p class="admin-footnote">For large APK files, use a dedicated file host or object storage. Store the final HTTPS download URL here; do not upload APKs into the website repository.</p>
+  </section>
+</main>
+<script src="assets/config.js"></script><script src="assets/admin.js"></script>
+</body></html>
