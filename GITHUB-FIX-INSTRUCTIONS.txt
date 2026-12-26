@@ -1,0 +1,18 @@
+NEXORA PLAY — FIXED FLAT FILE PACKAGE
+
+GitHub account: shanieshanti-jpg
+Repository: nexora-play
+Website: https://shanieshanti-jpg.github.io/nexora-play/
+Admin page: https://shanieshanti-jpg.github.io/nexora-play/admin.html
+
+IMPORTANT:
+This package is intentionally FLAT to match the repository layout currently shown
+in your screenshot. Upload every file in this ZIP directly to the repository root.
+Do not create an assets folder.
+
+The HTML now loads:
+styles.css, admin.css, config.js, app.js, admin.js, and nexora-hero.png
+directly from the repository root.
+
+When GitHub asks whether to replace existing files, replace them with these versions.
+Keep supabase-schema.sql and README-SETUP.txt in the root.

@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080a13"><title>NEXORA PLAY — Creator Portal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/admin.css">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body class="admin-page">
@@ -12,7 +12,7 @@
 <main class="admin-wrap">
   <section class="login-panel" id="loginPanel">
     <div class="eyebrow">NEXORA PLAY · SECURE ACCESS</div><h1>Creator <span>portal.</span></h1><p>Sign in with the administrator account you create in Supabase.</p>
-    <form id="loginForm"><label>Email address<input id="email" type="email" required autocomplete="username" placeholder="admin@example.com"></label><label>Password<input id="password" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="btn btn-primary" type="submit">Sign in securely ↗</button></form><div class="notice" id="loginNotice">Connect Supabase in assets/config.js before signing in.</div>
+    <form id="loginForm"><label>Email address<input id="email" type="email" required autocomplete="username" placeholder="admin@example.com"></label><label>Password<input id="password" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="btn btn-primary" type="submit">Sign in securely ↗</button></form><div class="notice" id="loginNotice">Connect Supabase in config.js before signing in.</div>
   </section>
   <section id="dashboard" class="dashboard hidden">
     <div class="dashboard-top"><div><div class="eyebrow">CONTROL CENTER</div><h1>Game <span>management.</span></h1><p>Manage your published collection from one place.</p></div><button class="btn btn-ghost" id="logoutBtn">Sign out</button></div>
@@ -35,5 +35,5 @@
     <p class="admin-footnote">For large APK files, use a dedicated file host or object storage. Store the final HTTPS download URL here; do not upload APKs into the website repository.</p>
   </section>
 </main>
-<script src="assets/config.js"></script><script src="assets/admin.js"></script>
+<script src="config.js"></script><script src="admin.js"></script>
 </body></html>
