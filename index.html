@@ -1,73 +1,49 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a13">
-  <meta name="description" content="NEXORA PLAY — discover your next gaming adventure.">
-  <title>NEXORA PLAY — Enter the Next Level</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a13">
+<meta name="description" content="NEXORA PLAY — discover standout mobile games and your next gaming adventure.">
+<title>NEXORA PLAY — Enter the Next Level</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <b>PLAY</b><small>ENTER THE NEXT LEVEL</small></span></a>
-    <nav class="main-nav"><a class="active" href="#home">Discover</a><a href="#library">Games</a><a href="#categories">Categories</a></nav>
-    <div class="header-actions"><a class="admin-link" href="admin.html">Creator portal ↗</a><button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button></div>
-  </header>
-
-  <main>
-    <section class="hero wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
-        <h1>PLAY BEYOND<br><span>THE ORDINARY.</span></h1>
-        <p class="hero-lede">Discover standout mobile games, explore new worlds and find your next obsession — all in one place.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#library">Explore games <span>↗</span></a><a class="btn btn-ghost" href="#categories">Browse categories</a></div>
-        <div class="hero-proof"><div class="proof-avatars"><i>✦</i><i>◈</i><i>✧</i></div><span>A growing universe of games</span></div>
-      </div>
-      <div class="hero-art">
-        <div class="art-frame"><img src="nexora-hero.png" alt="A futuristic portal opening into a cinematic gaming world"></div>
-        <div class="art-caption"><span class="caption-icon">✦</span><span><b>THE NEXORA UNIVERSE</b><small>New worlds. New challenges.</small></span><span class="caption-arrow">↗</span></div>
-        <div class="floating-chip chip-top">✧ DISCOVER</div><div class="floating-chip chip-bottom">LEVEL UP YOUR PLAY</div>
-      </div>
-    </section>
-
-    <section class="stats-strip wrap">
-      <div><b id="statGames">—</b><span>GAMES TO EXPLORE</span></div>
-      <div><b>∞</b><span>WAYS TO PLAY</span></div>
-      <div><b>01</b><span>DESTINATION</span></div>
-    </section>
-
-    <section class="section wrap" id="categories">
-      <div class="section-heading"><div><div class="eyebrow">FIND YOUR PLAYSTYLE</div><h2>Explore <span>categories</span></h2></div><p>Pick a world. Start playing.</p></div>
-      <div class="category-grid">
-        <button class="category-tile" data-category="Arcade"><span class="category-symbol">⚡</span><b>Arcade</b><small>Fast &amp; addictive</small><span class="tile-arrow">↗</span></button>
-        <button class="category-tile" data-category="Puzzle"><span class="category-symbol">◇</span><b>Puzzle</b><small>Think differently</small><span class="tile-arrow">↗</span></button>
-        <button class="category-tile" data-category="Racing"><span class="category-symbol">⌁</span><b>Racing</b><small>Full-throttle action</small><span class="tile-arrow">↗</span></button>
-        <button class="category-tile" data-category="Sports"><span class="category-symbol">◎</span><b>Sports</b><small>Bring your game</small><span class="tile-arrow">↗</span></button>
-        <button class="category-tile" data-category="Adventure"><span class="category-symbol">✧</span><b>Adventure</b><small>Go beyond</small><span class="tile-arrow">↗</span></button>
-        <button class="category-tile" data-category="Strategy"><span class="category-symbol">▦</span><b>Strategy</b><small>Plan your victory</small><span class="tile-arrow">↗</span></button>
-      </div>
-    </section>
-
-    <section class="section wrap" id="library">
-      <div class="section-heading library-heading"><div><div class="eyebrow">THE GAME COLLECTION</div><h2>Discover <span>your next game.</span></h2></div><div class="library-tools"><label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games..." aria-label="Search games"></label><select id="sortSelect" aria-label="Sort games"><option value="newest">Recently added</option><option value="az">Name A–Z</option><option value="popular">Most downloaded</option></select></div></div>
-      <div class="filter-row"><button class="filter-chip selected" data-filter="All">All games</button><button class="filter-chip" data-filter="Arcade">Arcade</button><button class="filter-chip" data-filter="Puzzle">Puzzle</button><button class="filter-chip" data-filter="Racing">Racing</button><button class="filter-chip" data-filter="Sports">Sports</button><button class="filter-chip" data-filter="Adventure">Adventure</button><button class="filter-chip" data-filter="Strategy">Strategy</button></div>
-      <div class="game-grid" id="gameGrid"><div class="loading-state">Preparing your game collection<span>✦</span></div></div>
-      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No games found</h3><p>Try a different search or category.</p></div>
-    </section>
-
-    <section class="cta-band wrap"><div><div class="eyebrow">BUILT FOR THE CURIOUS</div><h2>Your next favourite game<br>is <span>waiting.</span></h2><p>Explore the collection and find something worth playing.</p></div><a class="btn btn-primary" href="#library">Explore the library ↗</a></section>
-  </main>
-
-  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <b>PLAY</b><small>ENTER THE NEXT LEVEL</small></span></a><div class="footer-note">A universe of games, curated for play.</div><div class="footer-links"><a href="mailto:hello@example.com">Contact</a><a href="privacy.html">Privacy</a><a href="admin.html">Creator portal</a></div><small class="copyright">© <span id="year"></span> NEXORA PLAY. All rights reserved.</small></div></footer>
-
-  <dialog id="gameDialog" class="game-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
-  <script src="config.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="site-header">
+<a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <b>PLAY</b><small>ENTER THE NEXT LEVEL</small></span></a>
+<nav class="main-nav" id="mainNav"><a class="active" href="#home">Discover</a><a href="#library">Games</a><a href="#categories">Categories</a></nav>
+<div class="header-actions"><a class="admin-link" href="admin.html">Creator portal ↗</a><button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button></div>
+</header>
+<main>
+<section class="hero wrap" id="home">
+<div class="hero-copy"><div class="eyebrow"><span class="pulse-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+<h1>PLAY BEYOND<br><span>THE ORDINARY.</span></h1>
+<p class="hero-lede">Discover standout mobile games, explore new worlds and find your next obsession — all in one place.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#library">Explore games <span>↗</span></a><a class="btn btn-ghost" href="#categories">Browse categories</a></div>
+<div class="hero-proof"><div class="proof-avatars"><i>✦</i><i>◈</i><i>✧</i></div><span>A growing universe of games</span></div></div>
+<div class="hero-art"><div class="art-frame"><div class="portal-art"><div class="portal-ring"></div><div class="portal-core">N</div><span class="orbit orbit-a">✦</span><span class="orbit orbit-b">◇</span><span class="orbit orbit-c">✧</span></div></div>
+<div class="art-caption"><span class="caption-icon">✦</span><span><b>THE NEXORA UNIVERSE</b><small>New worlds. New challenges.</small></span><span class="caption-arrow">↗</span></div><div class="floating-chip chip-top">✧ DISCOVER</div><div class="floating-chip chip-bottom">LEVEL UP YOUR PLAY</div></div>
+</section>
+<section class="stats-strip wrap"><div><b id="statGames">—</b><span>GAMES TO EXPLORE</span></div><div><b>∞</b><span>WAYS TO PLAY</span></div><div><b>01</b><span>DESTINATION</span></div></section>
+<section class="section wrap" id="categories"><div class="section-heading"><div><div class="eyebrow">FIND YOUR PLAYSTYLE</div><h2>Explore <span>categories</span></h2></div><p>Pick a world. Start playing.</p></div>
+<div class="category-grid">
+<button class="category-tile" data-category="Arcade"><span class="category-symbol">⚡</span><b>Arcade</b><small>Fast &amp; addictive</small><span class="tile-arrow">↗</span></button>
+<button class="category-tile" data-category="Puzzle"><span class="category-symbol">◇</span><b>Puzzle</b><small>Think differently</small><span class="tile-arrow">↗</span></button>
+<button class="category-tile" data-category="Racing"><span class="category-symbol">⌁</span><b>Racing</b><small>Full-throttle action</small><span class="tile-arrow">↗</span></button>
+<button class="category-tile" data-category="Sports"><span class="category-symbol">◎</span><b>Sports</b><small>Bring your game</small><span class="tile-arrow">↗</span></button>
+<button class="category-tile" data-category="Adventure"><span class="category-symbol">✧</span><b>Adventure</b><small>Go beyond</small><span class="tile-arrow">↗</span></button>
+<button class="category-tile" data-category="Strategy"><span class="category-symbol">▦</span><b>Strategy</b><small>Plan your victory</small><span class="tile-arrow">↗</span></button>
+</div></section>
+<section class="section wrap" id="library"><div class="section-heading library-heading"><div><div class="eyebrow">THE GAME COLLECTION</div><h2>Discover <span>your next game.</span></h2></div>
+<div class="library-tools"><label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games..." aria-label="Search games"></label><select id="sortSelect" aria-label="Sort games"><option value="newest">Recently added</option><option value="az">Name A–Z</option><option value="popular">Most downloaded</option></select></div></div>
+<div class="filter-row"><button class="filter-chip selected" data-filter="All">All games</button><button class="filter-chip" data-filter="Arcade">Arcade</button><button class="filter-chip" data-filter="Puzzle">Puzzle</button><button class="filter-chip" data-filter="Racing">Racing</button><button class="filter-chip" data-filter="Sports">Sports</button><button class="filter-chip" data-filter="Adventure">Adventure</button><button class="filter-chip" data-filter="Strategy">Strategy</button></div>
+<div class="game-grid" id="gameGrid"><div class="loading-state">Preparing your game collection <span>✦</span></div></div>
+<div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No games found</h3><p>Try a different search or category.</p></div></section>
+<section class="cta-band wrap"><div><div class="eyebrow">BUILT FOR THE CURIOUS</div><h2>Your next favourite game<br>is <span>waiting.</span></h2><p>Explore the collection and find something worth playing.</p></div><a class="btn btn-primary" href="#library">Explore the library ↗</a></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <b>PLAY</b><small>ENTER THE NEXT LEVEL</small></span></a><div class="footer-note">A universe of games, curated for play.</div><div class="footer-links"><a href="mailto:hello@nexoraplay.com">Contact</a><a href="privacy.html">Privacy</a><a href="admin.html">Creator portal</a></div><small class="copyright">© <span id="year"></span> NEXORA PLAY. All rights reserved.</small></div></footer>
+<dialog id="gameDialog" class="game-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
