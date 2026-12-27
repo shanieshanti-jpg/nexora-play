@@ -1,0 +1,54 @@
+/* Homepage width correction only. Creator Portal is not affected. */
+html { width:100%; min-width:0; overflow-x:hidden; }
+body:not(.admin-page) {
+  width:100%; min-width:0; max-width:100%; margin:0;
+  overflow-x:hidden;
+}
+body:not(.admin-page) *,
+body:not(.admin-page) *::before,
+body:not(.admin-page) *::after { box-sizing:border-box; }
+body:not(.admin-page) .site-header {
+  width:100%; max-width:none; min-width:0;
+}
+body:not(.admin-page) main,
+body:not(.admin-page) .site-footer {
+  width:100%; max-width:none; min-width:0;
+}
+body:not(.admin-page) .wrap {
+  width:min(1160px, calc(100% - 40px));
+  max-width:1160px; min-width:0;
+  margin-left:auto; margin-right:auto;
+}
+body:not(.admin-page) .hero,
+body:not(.admin-page) .stats-strip,
+body:not(.admin-page) .section,
+body:not(.admin-page) .cta-band,
+body:not(.admin-page) .footer-inner,
+body:not(.admin-page) .hero-copy,
+body:not(.admin-page) .hero-art,
+body:not(.admin-page) .section-heading,
+body:not(.admin-page) .library-tools {
+  min-width:0;
+}
+body:not(.admin-page) .hero-art,
+body:not(.admin-page) .art-frame,
+body:not(.admin-page) .art-frame img,
+body:not(.admin-page) .game-grid,
+body:not(.admin-page) .category-grid { max-width:100%; }
+@media (max-width:650px) {
+  body:not(.admin-page) .wrap { width:calc(100% - 30px); max-width:none; }
+  body:not(.admin-page) .site-header { padding-left:15px; padding-right:15px; }
+  body:not(.admin-page) .hero {
+    width:calc(100% - 30px);
+    grid-template-columns:minmax(0,1fr);
+  }
+  body:not(.admin-page) .hero-copy,
+  body:not(.admin-page) .hero-art,
+  body:not(.admin-page) .art-frame { width:100%; }
+  body:not(.admin-page) .hero-art { justify-self:stretch; }
+  body:not(.admin-page) .stats-strip { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:390px) {
+  body:not(.admin-page) .wrap,
+  body:not(.admin-page) .hero { width:calc(100% - 24px); }
+}
