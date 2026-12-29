@@ -26,3 +26,18 @@ footer {
   width: 100%;
   max-width: 100%;
 }
+
+
+/* Mferoxie Games brand additions */
+.download-safety{display:flex;align-items:flex-start;gap:18px;margin:0 auto 42px;padding:22px 24px;border:1px solid #9b7bff44;border-radius:16px;background:linear-gradient(115deg,#17142b,#101426)}
+.download-safety .safety-icon{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#9b7bff20;color:#c8baff;font-size:22px}
+.download-safety h2{font:700 20px 'Space Grotesk';margin:5px 0 8px;color:#f4f2ff}
+.download-safety p{max-width:850px;margin:0;color:#a4abc0;font-size:12px;line-height:1.8}
+.privacy-content{max-width:850px;padding-bottom:70px}
+.privacy-content h1{font:700 clamp(30px,5vw,46px) 'Space Grotesk';margin:12px 0 22px}
+.privacy-content h2{font:600 19px 'Space Grotesk';margin:26px 0 8px}
+.privacy-content p{color:#a4abc0;font-size:13px;line-height:1.85}
+@media(max-width:600px){.download-safety{padding:17px;gap:12px}.download-safety h2{font-size:17px}}
+
+/* MFEROXIE ratings and download statistics */
+.rating-summary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0;color:var(--muted,#a6a8b8);font-size:11px}.rating-summary .stars{color:#ffc45c;letter-spacing:1px;font-size:13px}.rating-summary .user-stars{color:#70d9c3}.rating-divider{opacity:.5}.game-foot{gap:8px}.player-rating{margin:20px 0;padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.025)}.player-rating h3{margin:0 0 5px;font-size:12px;letter-spacing:.12em}.player-rating p,.player-rating small{color:var(--muted,#a6a8b8);font-size:12px}.rating-picker{display:flex;gap:8px;margin:10px 0}.rating-picker button{border:0;background:transparent;color:#ffc45c;font-size:30px;line-height:1;cursor:pointer;padding:2px}.rating-picker button:disabled{opacity:.55;cursor:default}.rating-picker button:hover{transform:scale(1.12)}
