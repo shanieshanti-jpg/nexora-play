@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Mferoxie Games",
+  "short_name": "Mferoxie",
+  "description": "Mferoxie Games is your destination for discovering and downloading exciting Android games. Explore arcade, puzzle, racing, sports, adventure and casual games, find new releases, and enjoy your favourite games on your Android device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080a13",
+  "theme_color": "#080a13",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "mferoxie-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
